@@ -48,7 +48,7 @@ class ReactorModuleConvergenceTest {
     private ReactorModuleConvergence rule;
 
     @BeforeEach
-    public void before() throws ExpressionEvaluationException {
+    protected void before() throws ExpressionEvaluationException {
         session = mock(MavenSession.class);
         rule = new ReactorModuleConvergence(session);
         rule.setLog(mock(EnforcerLogger.class));

@@ -52,7 +52,7 @@ class TestEvaluateBeanshell {
     private EvaluateBeanshell rule;
 
     @BeforeEach
-    public void setUp() throws Exception {
+    protected void setUp() throws Exception {
         rule.setLog(Mockito.mock(EnforcerLogger.class));
 
         // we need not testing ExpressionEvaluator
