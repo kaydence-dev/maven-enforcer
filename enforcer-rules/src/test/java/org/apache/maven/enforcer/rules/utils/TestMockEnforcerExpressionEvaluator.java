@@ -30,13 +30,13 @@ import static org.junit.jupiter.api.Assertions.fail;
 /**
  * The Class TestMockEnforcerExpressionEvaluator.
  */
-public class TestMockEnforcerExpressionEvaluator {
+class TestMockEnforcerExpressionEvaluator {
 
     /**
      * Test evaluate.
      */
     @Test
-    public void testEvaluate() {
+    protected void testEvaluate() {
         MavenSession session = EnforcerTestUtils.getMavenSession();
 
         PluginParameterExpressionEvaluator ev = new MockEnforcerExpressionEvaluator(session);

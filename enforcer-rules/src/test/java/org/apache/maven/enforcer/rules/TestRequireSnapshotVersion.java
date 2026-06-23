@@ -49,7 +49,7 @@ class TestRequireSnapshotVersion {
     private RequireSnapshotVersion rule;
 
     @BeforeEach
-    public void before() {
+    protected void before() {
         factory = new ArtifactStubFactory();
     }
 

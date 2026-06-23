@@ -7,3 +7,6 @@ target
 *.iml
 .checkstyle
 .DS_Store
+
+# graphify knowledge graph (kaydence tooling)
+graphify-out/

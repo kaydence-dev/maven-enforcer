@@ -52,7 +52,7 @@ class TestBannedRepositories {
     private BannedRepositories rule;
 
     @BeforeEach
-    public void setUp() {
+    protected void setUp() {
         rule.setLog(mock(EnforcerLogger.class));
     }
 
